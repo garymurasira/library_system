@@ -1,0 +1,32 @@
+[
+    {
+        "id": 2017044090032,
+        "created_at": "2026-05-13T13:36:51.584021",
+        "updated_at": "2026-05-13T13:36:51.584021",
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "genre": "Dystopian",
+        "isBorrowed": false
+    },
+    {
+        "id": 2017044090320,
+        "created_at": "2026-05-13T13:36:51.599002",
+        "updated_at": "2026-05-13T13:36:51.599002",
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "year": 1937,
+        "genre": "Fantasy",
+        "isBorrowed": false
+    },
+    {
+        "id": 2017044090032,
+        "created_at": "2026-05-13T13:36:51.584021",
+        "updated_at": "2026-05-13T13:36:51.584021",
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "genre": "Dystopian",
+        "isBorrowed": true
+    }
+]
